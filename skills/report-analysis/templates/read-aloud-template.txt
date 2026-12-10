@@ -1,0 +1,17 @@
+<Title of the analysis>. Spoken summary.
+
+This summary is written to be listened to. Numbers are rounded.
+
+The question. <One or two sentences.>
+
+The data. <What was analysed, how much, from when, who.>
+
+<Finding one. Short sentences. Numbers as words. No symbols.>
+
+<Finding two.>
+
+<What happened to each hypothesis.>
+
+Cautions. <Two or three short sentences: descriptive only, one window, association not cause, small groups.>
+
+That is the end of the summary. The full written report has the charts and the tables.
